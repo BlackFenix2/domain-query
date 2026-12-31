@@ -22,6 +22,7 @@
     "@emotion/server": "^11.4.0",
     "@emotion/styled": "^11.6.0",
     "@faker-js/faker": "^6.2.0",
+    "@fontsource/roboto": "^4.5.8",
     "@mui/icons-material": "^5.2.5",
     "@mui/material": "^5.2.5",
     "@sentry/nextjs": "^6.16.1",
